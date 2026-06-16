@@ -1,0 +1,44 @@
+Server Health Report
+Generated: Sun Jun 14 07:25:38 UTC 2026
+
+DISK USAGE
+Filesystem                                Size  Used Avail Use% Mounted on
+none                                      1.9G     0  1.9G   0% /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2
+none                                      1.9G  4.0K  1.9G   1% /mnt/wsl
+drivers                                   476G  427G   50G  90% /usr/lib/wsl/drivers
+/dev/sdd                                 1007G  8.5G  948G   1% /
+none                                      1.9G   84K  1.9G   1% /mnt/wslg
+none                                      1.9G     0  1.9G   0% /usr/lib/wsl/lib
+rootfs                                    1.9G  2.7M  1.9G   1% /init
+none                                      1.9G  908K  1.9G   1% /run
+none                                      1.9G     0  1.9G   0% /run/lock
+none                                      1.9G     0  1.9G   0% /run/shm
+none                                      1.9G   76K  1.9G   1% /mnt/wslg/versions.txt
+none                                      1.9G   76K  1.9G   1% /mnt/wslg/doc
+C:\                                       476G  427G   50G  90% /mnt/c
+snapfuse                                   64M   64M     0 100% /snap/core20/2686
+snapfuse                                   64M   64M     0 100% /snap/core20/2866
+snapfuse                                   74M   74M     0 100% /snap/core22/2411
+snapfuse                                   14M   14M     0 100% /snap/kubectl/3766
+snapfuse                                   14M   14M     0 100% /snap/kubectl/3804
+snapfuse                                  9.2M  9.2M     0 100% /snap/ngrok/404
+snapfuse                                   49M   49M     0 100% /snap/snapd/25935
+snapfuse                                   50M   50M     0 100% /snap/snapd/26865
+tmpfs                                     1.9G   16K  1.9G   1% /run/user/1000
+none                                      1.9G  696K  1.9G   1% /mnt/wsl/docker-desktop/shared-sockets/host-services
+/dev/sde                                  130M   66M   54M  55% /mnt/wsl/docker-desktop/docker-desktop-user-distro
+/dev/loop0                                723M  723M     0 100% /mnt/wsl/docker-desktop/cli-tools
+tmpfs                                     1.9G   16K  1.9G   1% /run/user/0
+C:\Program Files\Docker\Docker\resources  476G  427G   50G  90% /Docker/host
+
+MEMORY USAGE
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       2.5Gi       118Mi        14Mi       1.3Gi       1.2Gi
+Swap:          1.0Gi       339Mi       684Mi
+
+CPU INFO
+top - 07:25:38 up  1:15,  2 users,  load average: 0.99, 0.94, 0.87
+Tasks:  58 total,   1 running,  57 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  4.7 us,  5.9 sy,  0.0 ni, 88.2 id,  0.0 wa,  0.0 hi,  1.2 si,  0.0 st 
+MiB Mem :   3830.2 total,    118.2 free,   2552.0 used,   1350.9 buff/cache     
+MiB Swap:   1024.0 total,    684.6 free,    339.4 used.   1278.2 avail Mem
