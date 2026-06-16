@@ -4,6 +4,13 @@ pipeline {
 
     stages {
 
+        stage('Checkout Code') {
+            steps {
+                git branch: 'main',
+                url: 'https://github.com/Dharani154/Automation-Infrastructure.git'
+            }
+        }
+
         stage('Disk Check') {
             steps {
                 sh 'bash disk_check.sh'
