@@ -11,33 +11,39 @@ pipeline {
             }
         }
 
+        stage('Grant Permissions') {
+            steps {
+                sh 'chmod +x *.sh'
+            }
+        }
+
         stage('Disk Check') {
             steps {
-                sh 'bash disk_check.sh'
+                sh './disk_check.sh'
             }
         }
 
         stage('Memory Check') {
             steps {
-                sh 'bash memory_check.sh'
+                sh './memory_check.sh'
             }
         }
 
         stage('CPU Check') {
             steps {
-                sh 'bash cpu_check.sh'
+                sh './cpu_check.sh'
             }
         }
 
         stage('Backup') {
             steps {
-                sh 'bash backup.sh'
+                sh './backup.sh'
             }
         }
 
         stage('Generate Report') {
             steps {
-                sh 'bash Health_Report.sh'
+                sh './Health_Report.sh'
             }
         }
 
